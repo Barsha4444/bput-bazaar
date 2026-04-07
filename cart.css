@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #4a90e2, #9013fe);
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+/* Header */
+.cart-header {
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.cart-header nav {
+  margin-top: 10px;
+}
+
+.nav-btn {
+  padding: 10px 18px;
+  margin: 0 8px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.35);
+  transform: scale(1.05);
+}
+
+/* Card Container */
+.cart-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: 30px;
+  animation: slideUp 1s ease;
+}
+
+/* Table */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+  font-size: 16px;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 15px;
+  text-align: center;
+}
+
+.cart-table th {
+  background: rgba(255,255,255,0.2);
+}
+
+.cart-table tr:nth-child(even) {
+  background: rgba(255,255,255,0.1);
+}
+
+/* Summary */
+.cart-summary {
+  margin-top: 25px;
+  text-align: right;
+  font-size: 20px;
+}
+
+.checkout-btn {
+  background: #ffcc00;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #ffe680;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.cart-footer {
+  margin-top: 30px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

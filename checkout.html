@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout | BPUT Bazaar</title>
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body class="checkout-body">
+
+  <header class="checkout-header">
+    <h1>🧾 Checkout</h1>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="cart.html">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <main class="checkout-main">
+    <section class="order-summary">
+      <h2>Order Summary</h2>
+      <ul id="orderItems">
+        <!-- Items will be injected here -->
+      </ul>
+      <p class="total">Total: ₹<span id="orderTotal">0</span></p>
+    </section>
+
+    <section class="shipping-details">
+      <h2>Shipping Information</h2>
+      <form id="checkoutForm" onsubmit="placeOrder(event)">
+        <input type="text" placeholder="Full Name" required />
+        <input type="text" placeholder="Phone Number" required />
+        <input type="text" placeholder="Address Line 1" required />
+        <input type="text" placeholder="Address Line 2" />
+        <input type="text" placeholder="City" required />
+        <input type="text" placeholder="Postal Code" required />
+
+        <h3>Payment Method</h3>
+        <label><input type="radio" name="payment" value="COD" checked /> Cash on Delivery</label><br />
+        <label><input type="radio" name="payment" value="UPI" /> UPI</label><br />
+        <label><input type="radio" name="payment" value="Card" /> Debit/Credit Card</label><br />
+
+        <button type="submit">Place Order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="checkout-footer">
+    <p>&copy; 2025 BPUT Bazaar. Thank you for shopping with us!</p>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

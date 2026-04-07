@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+.checkout-header {
+  background: #2c3e50;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+.checkout-header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.checkout-main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+  justify-content: center;
+}
+.order-summary, .shipping-details {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 400px;
+}
+.order-summary ul {
+  list-style: none;
+  padding: 0;
+}
+.order-summary li {
+  margin-bottom: 10px;
+}
+.total {
+  font-weight: bold;
+  margin-top: 10px;
+}
+.shipping-details form input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.shipping-details form button {
+  padding: 10px 20px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.checkout-footer {
+  background: #eee;
+  text-align: center;
+  padding: 1rem;
+}

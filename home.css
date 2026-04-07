@@ -1,0 +1,151 @@
+/* ------------------------------------------------------ */
+/* BACKGROUND + GENERAL */
+/* ------------------------------------------------------ */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #007bff, #6a11cb);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Smooth Fade-in Animation */
+.fade-in {
+  animation: fadeIn 1.4s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------------------------------ */
+/* FLOATING EMOJIS */
+/* ------------------------------------------------------ */
+.floating-emoji {
+  position: fixed;
+  top: 100vh;
+  font-size: 40px;
+  animation: floatUp 7s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+}
+
+/* ------------------------------------------------------ */
+/* HEADER */
+/* ------------------------------------------------------ */
+.home-header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  width: 110px;
+  animation: pop 1.2s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* NAVBAR */
+.product-nav {
+  margin-top: 20px;
+}
+
+.product-nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 12px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.product-nav a:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #ffcc33;
+  color: black !important;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.logout-btn:hover {
+  background: #ffe680;
+  transform: scale(1.12);
+}
+
+/* ------------------------------------------------------ */
+/* SLIDESHOW */
+/* ------------------------------------------------------ */
+.slideshow-section {
+  margin: 40px auto;
+  width: 80%;
+  text-align: center;
+}
+
+.slideshow {
+  position: relative;
+  width: 100%;
+  height: 330px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 330px;
+  position: absolute;
+  animation: fadeSlide 1s ease;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.caption {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.5);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ------------------------------------------------------ */
+/* FOOTER */
+/* ------------------------------------------------------ */
+.home-footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: rgba(0,0,0,0.2);
+  border-top: 1px solid rgba(255,255,255,0.2);
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Hoodie Store</title>
+  <link rel="stylesheet" href="hoodies.css" />
+</head>
+<body>
+
+ 
+   <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🧥 Hoodie</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="Search hoodies & apparel...">
+      <button>🔍</button>
+    </div>
+  </nav>
+
+  <!-- HEADER SECTION -->
+  <header class="hoodie-header">
+    <div class="header-content">
+      <h1>Hoodie Collection 🧥</h1>
+      <p>Cozy, Stylish & Everyday Wear</p>
+    </div>
+    <!-- Floating Hoodie Emojis -->
+    <div class="floating-hoodies">
+      <span class="hoodie">🧥</span>
+      <span class="hoodie">🧥</span>
+      <span class="hoodie">🧥</span>
+      <span class="hoodie">🧥</span>
+      <span class="hoodie">🧥</span>
+    </div>
+  </header>
+
+
+  <!-- Slideshow Section -->
+  <section class="slideshow">
+    <div class="slide active">
+      <img src="hoad.png" alt="Classic Hoodie">
+      <div class="caption">
+        <h2>Classic Hoodie - 40% Off</h2>
+        <p>Warm fleece hoodie with embroidered college crest. Perfect for chilly mornings.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="ho1.png" alt="Zip-Up Hoodie">
+      <div class="caption">
+        <h2>Zip-Up Hoodie - 25% Off</h2>
+        <p>Stylish zip-up with soft lining and adjustable hood. Great for layering.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="ho3.png" alt="Graphic Hoodie">
+      <div class="caption">
+        <h2>Graphic Hoodie - 30% Off</h2>
+        <p>Bold prints and vibrant colors. Make a statement on campus.</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- HOODIE COLLECTION PRODUCT GRID -->
+<section class="product-grid" id="hoodieGrid">
+  <h2>Our College Hoodies Collection</h2>
+
+  <!-- Hoodie 1 -->
+  <div class="product">
+    <img src="ho2.png" alt="Classic Hoodie">
+    <h3>Classic Hoodie</h3>
+    <p>Soft fleece, perfect for daily wear</p>
+    <p class="price">₹399</p>
+
+    <label for="sizeh1">Size:</label>
+    <select id="sizeh1">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh1">Quantity:</label>
+    <input type="number" id="quantityh1" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 2 -->
+  <div class="product">
+    <img src="ho4.png" alt="Zipper Hoodie">
+    <h3>Zipper Hoodie</h3>
+    <p>Front zip, warm and stylish</p>
+    <p class="price">₹500</p>
+
+    <label for="sizeh2">Size:</label>
+    <select id="sizeh2">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh2">Quantity:</label>
+    <input type="number" id="quantityh2" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 3 -->
+  <div class="product">
+    <img src="ho5.png" alt="Oversized Hoodie">
+    <h3>Oversized Hoodie</h3>
+    <p>Loose fit, comfy and trendy</p>
+    <p class="price">₹499</p>
+
+    <label for="sizeh3">Size:</label>
+    <select id="sizeh3">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh3">Quantity:</label>
+    <input type="number" id="quantityh3" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 4 -->
+  <div class="product">
+    <img src="ho6.png" alt="College Logo Hoodie">
+    <h3>College Logo Hoodie</h3>
+    <p>Official college merch</p>
+    <p class="price">₹700</p>
+
+    <label for="sizeh4">Size:</label>
+    <select id="sizeh4">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh4">Quantity:</label>
+    <input type="number" id="quantityh4" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 5 -->
+  <div class="product">
+    <img src="ho7.png" alt="Graphic Print Hoodie">
+    <h3>Graphic Print Hoodie</h3>
+    <p>Trendy streetwear-style graphics</p>
+    <p class="price">₹650</p>
+
+    <label for="sizeh5">Size:</label>
+    <select id="sizeh5">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh5">Quantity:</label>
+    <input type="number" id="quantityh5" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 6 -->
+  <div class="product">
+    <img src="ho8.png" alt="Zip-Up Sports Hoodie">
+    <h3>Sports Hoodie</h3>
+    <p>Lightweight, moisture-wicking</p>
+    <p class="price">₹455</p>
+
+    <label for="sizeh6">Size:</label>
+    <select id="sizeh6">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh6">Quantity:</label>
+    <input type="number" id="quantityh6" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 7 -->
+  <div class="product">
+    <img src="hographic.png" alt="Minimal Hoodie">
+    <h3>Minimal Hoodie</h3>
+    <p>Clean design, premium fabric</p>
+    <p class="price">₹699</p>
+
+    <label for="sizeh7">Size:</label>
+    <select id="sizeh7">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh7">Quantity:</label>
+    <input type="number" id="quantityh7" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 8 -->
+  <div class="product">
+    <img src="hoodie 1.png" alt="Winter Warm Hoodie">
+    <h3>Winter Warm Hoodie</h3>
+    <p>Extra thick for cold days</p>
+    <p class="price">₹600</p>
+
+    <label for="sizeh8">Size:</label>
+    <select id="sizeh8">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh8">Quantity:</label>
+    <input type="number" id="quantityh8" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+  <!-- Hoodie 9 -->
+  <div class="product">
+    <img src="hoodie 3.png" alt="Eco-Friendly Hoodie">
+    <h3>Eco-Friendly Hoodie</h3>
+    <p>Made from recycled materials ♻️</p>
+    <p class="price">₹500</p>
+
+    <label for="sizeh9">Size:</label>
+    <select id="sizeh9">
+      <option value="">Select Size</option>
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+    </select>
+
+    <label for="quantityh9">Quantity:</label>
+    <input type="number" id="quantityh9" min="1" value="1">
+
+    <button class="wishlist-btn">❤️ Add to Wishlist</button>
+    <button class="addcart-btn">🛒 Add to Cart</button>
+  </div>
+
+</section>
+ 
+
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews">
+  <h2>Customer Reviews 📝</h2>
+
+  <div class="review">
+    <p>⭐⭐⭐⭐⭐ - <strong>Emma</strong></p>
+    <p>The Classic Grey Hoodie is so cozy! I wear it every day 💖</p>
+  </div>
+
+  <div class="review">
+    <p>⭐⭐⭐⭐ - <strong>Liam</strong></p>
+    <p>Black Zip Hoodie fits perfectly and looks sleek ✨</p>
+  </div>
+
+  <div class="review">
+    <p>⭐⭐⭐⭐⭐ - <strong>Sophia</strong></p>
+    <p>Blue Oversized Hoodie is super comfy and stylish 🌊</p>
+  </div>
+</section>
+
+<!-- HOODIE REVIEW SUBMISSION FORM -->
+<section class="review-form-section">
+  <form class="review-form">
+    <h3>Submit Your Hoodie Review 👕</h3>
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="rating">Rating</label>
+    <select id="rating" name="rating" required>
+      <option value="">Select rating</option>
+      <option value="5">⭐⭐⭐⭐⭐ - 5</option>
+      <option value="4">⭐⭐⭐⭐ - 4</option>
+      <option value="3">⭐⭐⭐ - 3</option>
+      <option value="2">⭐⭐ - 2</option>
+      <option value="1">⭐ - 1</option>
+    </select>
+
+    <label for="review">Your Review</label>
+    <textarea id="review" name="review" rows="5" placeholder="Write your hoodie review..." required></textarea>
+
+    <button type="submit">Submit Review</button>
+  </form>
+</section>
+
+
+  <script src="hoodies.js"></script>
+</body>
+</html>

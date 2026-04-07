@@ -1,0 +1,158 @@
+/* --------------- GLOBAL BACKGROUND ANIMATION --------------- */
+.home-body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(130deg, #6a11cb, #2575fc, #ff8a00);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* --------------- FLOATING EMOJIS --------------- */
+.floating-emoji {
+  position: absolute;
+  top: 100vh;
+  font-size: 40px;
+  animation: floatUp 7s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+/* --------------- HEADER SECTION --------------- */
+.home-header {
+  text-align: center;
+  padding: 50px 20px;
+  color: #fff;
+  animation: fadeDown 1.5s ease;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.logo {
+  width: 110px;
+  margin-bottom: 10px;
+  animation: floatLogo 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatLogo {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-12px); }
+}
+
+.slogan {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* NAVIGATION */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.nav-btn {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #ffcc00, #ff9900);
+  color: #000;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0 0 10px rgba(255, 200, 0, 0.7);
+  border: 2px solid #fff;
+}
+
+/* Hover effect (glow + scale) */
+.nav-btn:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px #ffeb3b, 0 0 30px #ffcc00;
+}
+
+/* Click effect */
+.nav-btn:active {
+  transform: scale(1.05);
+}
+
+
+.login-btn {
+  padding: 8px 15px;
+  background: #ffcc00;
+  color: black !important;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #ffe158;
+  transform: scale(1.1);
+}
+
+/* --------------- MAIN SECTION --------------- */
+.welcome-section {
+  text-align: center;
+  margin-top: 40px;
+  color: white;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeUp 1.8s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.welcome-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.welcome-section p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* START SHOPPING BUTTON */
+.shop-now {
+  background: #ffffff;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  box-shadow: 0 0 12px rgba(255,255,255,0.8);
+  transition: 0.3s;
+}
+
+.shop-now:hover {
+  background: #ffcc00;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ffcc00;
+}
+
+/* --------------- FOOTER --------------- */
+.home-footer {
+  text-align: center;
+  margin-top: 80px;
+  color: #fff;
+  padding-bottom: 20px;
+  opacity: 0.9;
+}
